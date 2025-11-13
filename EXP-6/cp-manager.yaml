@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cp-manager
+  namespace: cp
+  labels:
+    app: cp-manager
+spec:
+  containers:
+  - name: manager
+    image: httpd
+    ports:
+      - containerPort: 80

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dp-agent
+  labels:
+    role: data-plane
+spec:
+  containers:
+  - name: dp-agent
+    image: busybox
+    command: ["sh", "-c", "while true; do echo 'Data-plane node running'; sleep 5; done"]

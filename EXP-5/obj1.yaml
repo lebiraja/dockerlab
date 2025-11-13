@@ -1,0 +1,7 @@
+apiVersion: mycompany.com/v1
+kind: CronTask
+metadata:
+  name: my-hourly-backup
+spec:
+  schedule: "0 * * * *"
+  task: "backup" 

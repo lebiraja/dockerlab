@@ -1,0 +1,9 @@
+helm repo add bitnami https://charts.bitnami.com/bitnami
+helm repo update
+helm search repo wordpress
+helm install my-wordpress bitnami/wordpress
+kubectl get all
+helm upgrade my-wordpress bitnami/wordpress
+minikube service my-wordpress --url
+helm rollback my-wordpress 1
+helm uninstall my-wordpress

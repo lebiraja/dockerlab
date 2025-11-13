@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cp-policies
+  namespace: cp
+data:
+  policyA: "Log all data-plane activity"
+  policyB: "Report status every 10 seconds" 

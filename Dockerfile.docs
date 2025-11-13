@@ -1,0 +1,19 @@
+FROM nginx:latest
+
+# Copy all markdown documentation to nginx web server
+COPY *.md /usr/share/nginx/html/
+COPY README.md /usr/share/nginx/html/index.html
+
+# Copy experiment files for reference
+COPY EXP-1/ /usr/share/nginx/html/EXP-1/
+COPY EXP-2/ /usr/share/nginx/html/EXP-2/
+COPY EXP-3/ /usr/share/nginx/html/EXP-3/
+COPY EXP-4/ /usr/share/nginx/html/EXP-4/
+COPY EXP-5/ /usr/share/nginx/html/EXP-5/
+COPY EXP-6/ /usr/share/nginx/html/EXP-6/
+
+# Expose port 80 for web access
+EXPOSE 80
+
+# Default command
+CMD ["nginx", "-g", "daemon off;"]
